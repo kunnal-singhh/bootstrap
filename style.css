@@ -1,0 +1,36 @@
+/* .image{ 
+    background-image: url(./imageBird.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: left;
+} */
+ .container{ 
+    width: 50%;
+ }
+
+@media(max-width: 1200px){
+    .container{
+        width: 50%;
+    }
+}
+/* @media(max-width: 965px){
+    .container{
+        width: 50%;
+    }
+   
+}
+@media(max-width: 767px){
+    .container{
+        width: 50%;
+    }
+}
+@media(max-width: 576px){
+    .container{
+        width: 40%;
+    }
+} */
+
+.image :hover{ 
+    transform: rotateY(180deg);
+    
+}
